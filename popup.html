@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-i18n="extensionName">BOSS 岗位自动沟通助手</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1 data-i18n="extensionName">BOSS 岗位自动沟通助手</h1>
+        <span id="statusBadge" class="badge" data-i18n="statusIdle">未启动</span>
+      </header>
+
+      <section class="page-check" aria-labelledby="pageTitle">
+        <div class="section-heading">
+          <h2 id="pageTitle" data-i18n="currentSearchPage">当前搜索页</h2>
+          <button id="refreshButton" class="icon-button" type="button" title="重新检查当前页面" aria-label="重新检查当前页面" data-i18n-title="refreshPage" data-i18n-aria-label="refreshPage">↻</button>
+        </div>
+        <dl>
+          <div><dt data-i18n="searchKeyword">搜索词</dt><dd id="pageQuery" data-i18n="checking">检查中</dd></div>
+          <div><dt data-i18n="recognizedJobs">已识别岗位</dt><dd id="pageCount">0</dd></div>
+        </dl>
+        <p id="pageMessage" class="muted" data-i18n="openOnSearchPage">请在 BOSS 搜索结果页打开扩展。</p>
+        <ul id="previewList" class="preview-list"></ul>
+      </section>
+
+      <section aria-labelledby="settingsTitle">
+        <h2 id="settingsTitle" data-i18n="runSettings">运行设置</h2>
+        <label>
+          <span data-i18n="searchKeyword">搜索词</span>
+          <input id="keywordInput" type="text" value="AI讲师" maxlength="30">
+        </label>
+        <div class="field-grid">
+          <label>
+            <span data-i18n="quantity">数量</span>
+            <input id="countInput" type="number" value="100" min="1" max="100" step="1">
+          </label>
+          <label>
+            <span data-i18n="intervalSeconds">间隔（秒）</span>
+            <input id="intervalInput" type="number" value="7" min="7" max="600" step="1">
+          </label>
+        </div>
+      </section>
+
+      <section class="progress-section" aria-labelledby="progressTitle">
+        <div class="section-heading">
+          <h2 id="progressTitle" data-i18n="runProgress">执行进度</h2>
+          <strong id="progressText">0 / 100</strong>
+        </div>
+        <div class="progress-track" aria-hidden="true"><div id="progressBar"></div></div>
+        <p id="runnerMessage" class="runner-message" data-i18n="realCommunicationWarning">点击开始后会真实发起岗位沟通。</p>
+        <p id="countdown" class="muted"></p>
+      </section>
+
+      <footer>
+        <button id="startButton" class="primary" type="button" data-i18n="startCommunication">开始沟通</button>
+        <button id="stopButton" class="danger" type="button" disabled data-i18n="stopTask">停止任务</button>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

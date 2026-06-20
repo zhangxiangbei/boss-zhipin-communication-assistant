@@ -1,0 +1,198 @@
+{
+  "extensionName": {
+    "message": "BOSS Job Communication Assistant"
+  },
+  "extensionDescription": {
+    "message": "Select jobs one by one and start communication at a fixed interval on a prepared BOSS search page."
+  },
+  "actionTitle": {
+    "message": "BOSS Job Communication Assistant"
+  },
+  "statusIdle": {
+    "message": "Not started"
+  },
+  "statusRunning": {
+    "message": "Running"
+  },
+  "statusClosing": {
+    "message": "Waiting"
+  },
+  "statusCompleted": {
+    "message": "Completed"
+  },
+  "statusStopped": {
+    "message": "Stopped"
+  },
+  "statusError": {
+    "message": "Error"
+  },
+  "currentSearchPage": {
+    "message": "Current search page"
+  },
+  "refreshPage": {
+    "message": "Check the current page again"
+  },
+  "searchKeyword": {
+    "message": "Keyword"
+  },
+  "recognizedJobs": {
+    "message": "Jobs recognized"
+  },
+  "checking": {
+    "message": "Checking"
+  },
+  "openOnSearchPage": {
+    "message": "Open the extension on a BOSS job search results page."
+  },
+  "runSettings": {
+    "message": "Run settings"
+  },
+  "quantity": {
+    "message": "Quantity"
+  },
+  "intervalSeconds": {
+    "message": "Interval (seconds)"
+  },
+  "runProgress": {
+    "message": "Progress"
+  },
+  "realCommunicationWarning": {
+    "message": "Starting will send real job communication requests."
+  },
+  "startCommunication": {
+    "message": "Start"
+  },
+  "stopTask": {
+    "message": "Stop"
+  },
+  "unavailable": {
+    "message": "Unavailable"
+  },
+  "cannotCheckPage": {
+    "message": "Unable to check the current page."
+  },
+  "emptyValue": {
+    "message": "Empty"
+  },
+  "previewConfirmation": {
+    "message": "Confirm that the preview below matches the target jobs in the left-hand list before starting."
+  },
+  "openSearchPageFirst": {
+    "message": "Open a BOSS job search results page first."
+  },
+  "noJobsRecognized": {
+    "message": "No jobs were recognized in the left-hand list. Detail links found: $COUNT$. Refresh the page and try again.",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "waitingToStart": {
+    "message": "Waiting to start."
+  },
+  "nextActionIn": {
+    "message": "Next action in about $SECONDS$ seconds",
+    "placeholders": {
+      "seconds": { "content": "$1" }
+    }
+  },
+  "noActiveTab": {
+    "message": "No active tab was found."
+  },
+  "currentPageNoJobs": {
+    "message": "No processable jobs were recognized in the left-hand list. The task was not started."
+  },
+  "startFailed": {
+    "message": "Failed to start."
+  },
+  "pageCheckFailed": {
+    "message": "Page check failed"
+  },
+  "manuallyStopped": {
+    "message": "The task was stopped manually."
+  },
+  "cannotReadSearchPage": {
+    "message": "Unable to read the search page: $ERROR$",
+    "placeholders": {
+      "error": { "content": "$1" }
+    }
+  },
+  "skippedMessage": {
+    "message": "$ERROR$: $JOB$. Continuing in $SECONDS$ seconds.",
+    "placeholders": {
+      "error": { "content": "$1" },
+      "job": { "content": "$2" },
+      "seconds": { "content": "$3" }
+    }
+  },
+  "noNewJobsEnd": {
+    "message": "No new job was found after 3 attempts. This run ended with $COUNT$ successful communications.",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "temporarilyNoNewJobs": {
+    "message": "No new jobs are available yet"
+  },
+  "temporaryNoJobRetry": {
+    "message": "$ERROR$. Retrying in $SECONDS$ seconds ($ATTEMPT$/3).",
+    "placeholders": {
+      "error": { "content": "$1" },
+      "seconds": { "content": "$2" },
+      "attempt": { "content": "$3" }
+    }
+  },
+  "communicatedProgress": {
+    "message": "Communicated with $PROCESSED$/$TARGET$: $JOB$",
+    "placeholders": {
+      "processed": { "content": "$1" },
+      "target": { "content": "$2" },
+      "job": { "content": "$3" }
+    }
+  },
+  "runCompleted": {
+    "message": "Run complete. Communication was started for $COUNT$ jobs.",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "jobListNotRecognized": {
+    "message": "The left-hand job list was not recognized. Refresh the page and try again."
+  },
+  "queryMismatch": {
+    "message": "The current keyword is “$ACTUAL$”. Search for “$EXPECTED$” first.",
+    "placeholders": {
+      "actual": { "content": "$1" },
+      "expected": { "content": "$2" }
+    }
+  },
+  "runStarted": {
+    "message": "Keyword “$QUERY$” confirmed. Starting communication one job at a time.",
+    "placeholders": {
+      "query": { "content": "$1" }
+    }
+  },
+  "unknownMessage": {
+    "message": "Unknown message"
+  },
+  "searchPageClosed": {
+    "message": "The search results page was closed. The task has stopped."
+  },
+  "unnamedJob": {
+    "message": "Unnamed job"
+  },
+  "alreadyCommunicatedSkipped": {
+    "message": "This job already has a conversation and was skipped"
+  },
+  "communicateButtonMissing": {
+    "message": "The “立即沟通” button was not found in the job details"
+  },
+  "stayButtonMissingPaused": {
+    "message": "The “留在此页” button did not appear after clicking “立即沟通”; the task was paused"
+  },
+  "noNewJobLinks": {
+    "message": "No new job links are currently available in the list"
+  },
+  "jobListMissing": {
+    "message": "The left-hand job list was not recognized"
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "extensionName": {
+    "message": "BOSS 岗位自动沟通助手"
+  },
+  "extensionDescription": {
+    "message": "在已准备好的 BOSS 搜索结果页中，按固定间隔逐个选择岗位并发起立即沟通。"
+  },
+  "actionTitle": {
+    "message": "BOSS 岗位自动沟通助手"
+  },
+  "statusIdle": {
+    "message": "未启动"
+  },
+  "statusRunning": {
+    "message": "运行中"
+  },
+  "statusClosing": {
+    "message": "等待关闭"
+  },
+  "statusCompleted": {
+    "message": "已完成"
+  },
+  "statusStopped": {
+    "message": "已停止"
+  },
+  "statusError": {
+    "message": "错误"
+  },
+  "currentSearchPage": {
+    "message": "当前搜索页"
+  },
+  "refreshPage": {
+    "message": "重新检查当前页面"
+  },
+  "searchKeyword": {
+    "message": "搜索词"
+  },
+  "recognizedJobs": {
+    "message": "已识别岗位"
+  },
+  "checking": {
+    "message": "检查中"
+  },
+  "openOnSearchPage": {
+    "message": "请在 BOSS 搜索结果页打开扩展。"
+  },
+  "runSettings": {
+    "message": "运行设置"
+  },
+  "quantity": {
+    "message": "数量"
+  },
+  "intervalSeconds": {
+    "message": "间隔（秒）"
+  },
+  "runProgress": {
+    "message": "执行进度"
+  },
+  "realCommunicationWarning": {
+    "message": "点击开始后会真实发起岗位沟通。"
+  },
+  "startCommunication": {
+    "message": "开始沟通"
+  },
+  "stopTask": {
+    "message": "停止任务"
+  },
+  "unavailable": {
+    "message": "不可用"
+  },
+  "cannotCheckPage": {
+    "message": "无法检查当前页面。"
+  },
+  "emptyValue": {
+    "message": "空"
+  },
+  "previewConfirmation": {
+    "message": "启动前请确认下方预览确实来自左侧目标岗位列表。"
+  },
+  "openSearchPageFirst": {
+    "message": "请先打开 BOSS 职位搜索结果页。"
+  },
+  "noJobsRecognized": {
+    "message": "未识别到左侧岗位。页面详情链接总数：$COUNT$。请刷新页面后重试。",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "waitingToStart": {
+    "message": "等待开始。"
+  },
+  "nextActionIn": {
+    "message": "下一步约 $SECONDS$ 秒后执行",
+    "placeholders": {
+      "seconds": { "content": "$1" }
+    }
+  },
+  "noActiveTab": {
+    "message": "没有活动标签页。"
+  },
+  "currentPageNoJobs": {
+    "message": "当前页面没有识别到可处理的左侧岗位列表，任务未启动。"
+  },
+  "startFailed": {
+    "message": "启动失败。"
+  },
+  "pageCheckFailed": {
+    "message": "页面检查失败"
+  },
+  "manuallyStopped": {
+    "message": "已手动停止任务。"
+  },
+  "cannotReadSearchPage": {
+    "message": "无法读取搜索页：$ERROR$",
+    "placeholders": {
+      "error": { "content": "$1" }
+    }
+  },
+  "skippedMessage": {
+    "message": "$ERROR$：$JOB$。$SECONDS$ 秒后继续。",
+    "placeholders": {
+      "error": { "content": "$1" },
+      "job": { "content": "$2" },
+      "seconds": { "content": "$3" }
+    }
+  },
+  "noNewJobsEnd": {
+    "message": "连续 3 次没有找到新岗位，本轮结束；成功沟通 $COUNT$ 个。",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "temporarilyNoNewJobs": {
+    "message": "暂时没有新岗位"
+  },
+  "temporaryNoJobRetry": {
+    "message": "$ERROR$，$SECONDS$ 秒后重试（$ATTEMPT$/3）。",
+    "placeholders": {
+      "error": { "content": "$1" },
+      "seconds": { "content": "$2" },
+      "attempt": { "content": "$3" }
+    }
+  },
+  "communicatedProgress": {
+    "message": "已沟通 $PROCESSED$/$TARGET$：$JOB$",
+    "placeholders": {
+      "processed": { "content": "$1" },
+      "target": { "content": "$2" },
+      "job": { "content": "$3" }
+    }
+  },
+  "runCompleted": {
+    "message": "本轮完成，已依次沟通 $COUNT$ 个岗位。",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "jobListNotRecognized": {
+    "message": "没有识别到左侧岗位列表，请刷新页面后重试。"
+  },
+  "queryMismatch": {
+    "message": "当前搜索词是“$ACTUAL$”，请先搜索“$EXPECTED$”。",
+    "placeholders": {
+      "actual": { "content": "$1" },
+      "expected": { "content": "$2" }
+    }
+  },
+  "runStarted": {
+    "message": "已确认搜索词“$QUERY$”，开始逐个发起沟通。",
+    "placeholders": {
+      "query": { "content": "$1" }
+    }
+  },
+  "unknownMessage": {
+    "message": "未知消息"
+  },
+  "searchPageClosed": {
+    "message": "搜索结果页已关闭，任务停止。"
+  },
+  "unnamedJob": {
+    "message": "未命名岗位"
+  },
+  "alreadyCommunicatedSkipped": {
+    "message": "该岗位已经沟通过，已跳过"
+  },
+  "communicateButtonMissing": {
+    "message": "右侧详情中没有找到“立即沟通”按钮"
+  },
+  "stayButtonMissingPaused": {
+    "message": "点击“立即沟通”后没有找到“留在此页”按钮，任务已暂停"
+  },
+  "noNewJobLinks": {
+    "message": "当前列表暂时没有新的岗位链接"
+  },
+  "jobListMissing": {
+    "message": "没有识别到左侧岗位列表"
+  }
+}

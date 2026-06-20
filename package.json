@@ -1,0 +1,9 @@
+{
+  "name": "boss-zhipin-communication-assistant",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Bilingual Chrome extension for assisted job communication on BOSS Zhipin.",
+  "scripts": {
+    "test": "node --check popup.js && node --check service-worker.js && node --check content-script.js && node scripts/validate-i18n.js"
+  }
+}
